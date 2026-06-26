@@ -63,9 +63,16 @@ Abre una terminal en VS Code y ejecuta:
 python src/00_verificar_entorno.py
 python src/01_explorar_datos.py
 python src/02_reporte_rural_CON_ERRORES.py
+python src/03_pruebas_reporte.py
 ```
 
-El tercer comando debe fallar al inicio. Esa falla es intencional. El reto consiste en corregir el archivo `src/02_reporte_rural_CON_ERRORES.py` hasta que funcione correctamente.
+El archivo corregido debe generar el reporte en `output/reporte_rural.txt` y superar las pruebas del script `src/03_pruebas_reporte.py`.
+
+## Estado actual del proyecto
+
+- El script `src/02_reporte_rural_CON_ERRORES.py` fue corregido y ejecutado correctamente.
+- El archivo `output/reporte_rural.txt` se generó con el resumen de productos y la finca de mayor ingreso.
+- El script `src/03_pruebas_reporte.py` pasó todas las comprobaciones.
 
 ## Prueba final
 
